@@ -1,0 +1,10 @@
+asistencia:
+  clave-interna: 4f37f2e27ed049f1713a3635afd5bb4b6e89f827bb01db24c5085fcb8e862a9b
+spring:
+  cloud:
+    openfeign:
+      client:
+        config:
+          default:
+            connectTimeout: 2000
+            readTimeout: 3000

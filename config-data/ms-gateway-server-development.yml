@@ -1,0 +1,45 @@
+server:
+  port: 8080
+eureka:
+  instance:
+    hostname: localhost
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: usuarios
+              uri: lb://ms-usuarios-service
+              predicates:
+                - Path=/usuarios/**
+            - id: cursos
+              uri: lb://ms-cursos-service
+              predicates:
+                - Path=/carreras/**,/cursos/**
+            - id: matriculas
+              uri: lb://ms-matriculas-service
+              predicates:
+                - Path=/matriculas/**
+            - id: sesiones
+              uri: lb://ms-sesiones-service
+              predicates:
+                - Path=/sesiones/**
+            - id: asistencias
+              uri: lb://ms-asistencias-service
+              predicates:
+                - Path=/asistencias/**
+            - id: justificaciones
+              uri: lb://ms-justificaciones-service
+              predicates:
+                - Path=/justificaciones/**
+asistencia:
+  cuentas:
+    admin: "12345678"
+    docente: "12345678"
+    ana: "12345678"
+    luis: "12345678"
+    carla: "12345678"

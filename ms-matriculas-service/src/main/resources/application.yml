@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: ms-matriculas-service
+  profiles:
+    active: development
+  config:
+    import: configserver:http://localhost:7070
