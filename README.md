@@ -45,7 +45,7 @@ durante el período 2026-II. La matrícula y la sesión se vinculan al curso de 
    MsEurekaServerApplication.
 5. Inicia las seis clases Application de negocio y, al final,
    MsGatewayServerApplication. Espera a que los servicios aparezcan en Eureka
-   en http://127.0.0.1:8761. El cliente de Eureka actualiza su registro
+   en http://localhost:8761. El cliente de Eureka actualiza su registro
    periódicamente, así que una ruta puede tardar unos segundos en estar disponible.
 
 ### Variables por aplicación
@@ -107,7 +107,7 @@ interna al servicio de destino. Los servicios de negocio aceptan las llamadas
 internas con esa clave y escuchan en la interfaz local. Si se expone el Gateway
 fuera de la máquina, usa HTTPS.
 
-## Flujo y puntos del código para explicar
+## Flujo y puntos del código
 
 1. El administrador registra perfiles y crea una carrera y un curso, por
    ejemplo Ingeniería de Software, semestre VII y período 2026-II. Después
