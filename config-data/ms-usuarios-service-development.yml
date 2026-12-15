@@ -9,7 +9,7 @@ eureka:
 spring:
   datasource:
     driver-class-name: org.mariadb.jdbc.Driver
-    url: jdbc:mariadb://localhost:3306/asistenciadata?useSSL=false&allowPublicKeyRetrieval=true
+    url: jdbc:mariadb://localhost:3306/asistenciaData?useSSL=false&allowPublicKeyRetrieval=true
     username: asisuser
     password: 123456
   jpa:
